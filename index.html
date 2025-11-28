@@ -1,0 +1,171 @@
+<!doctype html> 
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Vive la Fiesta del San Pedro en Neiva</title>
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="description" content="Información y galería de las Fiestas del San Pedro en Neiva.">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <img src="img/logo.png" alt="Logo Fiestas del San Pedro" class="logo">
+      <nav class="main-nav" aria-label="Navegación principal">
+        <ul class="nav-list" role="menubar">
+          <li role="none"><a role="menuitem" href="#inicio">Inicio</a></li>
+
+          <!-- Historia ahora es un enlace directo -->
+          <li role="none"><a role="menuitem" href="#historia">Historia</a></li>
+
+          <li role="none"><a role="menuitem" href="#fechas">Fechas del Evento</a></li>
+          <li role="none"><a role="menuitem" href="#turismo">Turismo</a></li>
+          <li role="none"><a role="menuitem" href="#galeria">Galería de Fotos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / encabezado principal -->
+    <section id="inicio" class="hero">
+      <div class="hero-left">
+        <img src="img/slider1.jpg" alt="Baile tradicional de las Fiestas del San Pedro" class="hero-image">
+      </div>
+      <div class="hero-right">
+        <h1>Vive la Fiesta del San Pedro en Neiva</h1>
+        <p id="saludo" class="saludo" aria-live="polite"></p>
+
+        <p class="lead">
+          Cada año, Neiva se viste de colores que representan la alegría de un país orgulloso de su cultura. En el Festival de San Pedro, tanto locales como extranjeros se reúnen en el Huila para celebrar, durante varios días, lo mejor de la cultura, baile, música, gastronomía y, en general, el folclor de esta zona de Colombia.
+          <br><br>
+          Si tienes planeado viajar al país a mitad de año, ábrele un espacio en tu agenda para visitar Neiva, donde serás recibido con una de las fiestas más emblemáticas del país y por la gente que lleva esta tradición en la sangre. Por esto, aquí te sentirás como en un lugar que ya habías visitado antes y querrás hacer parte de las actividades y de todo lo que encierra este evento.
+        </p>
+
+        <div class="mini-gallery">
+          <figure>
+            <img src="img/thumb1.jpg" alt="Desfile de comparsas" />
+          </figure>
+          <figure>
+            <img src="img/thumb2.jpg" alt="Reinado departamental" />
+          </figure>
+          <figure>
+            <img src="img/thumb3.jpg" alt="Gastronomía huilense" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slider -->
+    <section class="slider-section" aria-label="Slider de imágenes">
+      <div class="slider" id="slider">
+        <button class="slider-btn prev" id="prevBtn" aria-label="Imagen anterior">&lt;</button>
+        <img id="sliderImage" src="img/slider1.jpg" alt="Imagen del festival" />
+        <button class="slider-btn next" id="nextBtn" aria-label="Imagen siguiente">&gt;</button>
+        <div class="slider-dots" id="sliderDots" aria-hidden="false"></div>
+      </div>
+    </section>
+
+    <!-- Contenido de secciones -->
+    <section id="fechas" class="content-section">
+      <h2>Fechas del Evento</h2>
+      <p>Las principales actividades se realizan en los últimos días de junio y los primeros de julio. Encuentra el calendario con horarios y lugares en esta sección.</p>
+    </section>
+
+    <!-- ======= HISTORIA ======= -->
+    <section id="historia" class="content-section historia-section">
+      <h2>Historia</h2>
+
+      <!-- NUEVO TÍTULO NORMAL SIN NEGRILLA -->
+      <p style="font-weight: normal; font-size: 20px; margin-top: -10px;">
+        ¿Qué es el Festival de San Pedro?
+      </p>
+
+      <p class="historia-intro">
+        El Festival Folclórico, Reinado Nacional del Bambuco y Muestra Internacional del Folclor, más conocido como el Festival de San Pedro, logra atraer a miles de personas dispuestas a vivir días inolvidables llenos de cultura, diversión y un intercambio cultural que vale la pena experimentar. Este se inició en honor a San Juan Bautista, un santo de la antigua Europa cristiana, que llegó a América por los españoles. En 1790, el gobernador de esta provincia llevó a cabo por primera vez esta celebración por orden del Rey de España; durante 10 días reunió lo mejor de la cultura de esta zona. En ese entonces, los huilenses se dedicaban a exponer, a través de diversas expresiones culturales como la danza y la música, concursos y tradiciones; esa tradición se mantiene firme hoy en día.
+      </p>
+
+      <div class="historia-gallery" role="list" aria-label="Galería histórica del festival">
+        <figure class="hist-img" role="listitem">
+          <img src="img/historia_1_callejero.jpg" alt="Público y comparsas en desfile callejero" />
+        </figure>
+        <figure class="hist-img" role="listitem">
+          <img src="img/historia_2_carrozas.jpg" alt="Carrozas y agrupaciones tradicionales" />
+        </figure>
+        <figure class="hist-img" role="listitem">
+          <img src="img/historia_3_bailarines.jpg" alt="Pareja de bailarines con trajes típicos" />
+        </figure>
+      </div>
+    </section>
+
+    <!-- TURISMO -->
+    <section id="turismo" class="content-section turismo-section">
+      <h2>Turismo</h2>
+
+      <p class="turismo-intro">
+        ¿Cuáles son las actividades que no te puedes perder? Además de la música y bailes típicos,
+        podrás disfrutar la comida y otras expresiones culturales que debes presenciar.
+      </p>
+
+      <div class="turismo-cards" role="list" aria-label="Actividades turísticas destacadas">
+        
+        <article class="turismo-card" role="listitem" tabindex="0">
+          <div class="card-image-wrap">
+            <img src="img/turismo_1_sanjuanero.jpg" alt="Pareja bailando danza tradicional Sanjuanero" class="card-image">
+          </div>
+          <h3 class="card-title">Bailes Típicos</h3>
+          <p class="card-text">
+            El Sanjuanero hace parte del listado de bailes típicos colombianos que se toman las festividades. En esta época las calles se llenan de bailarines que durante todo un año ensayan y crean coreografías únicas que se complementan con la música en vivo.
+          </p>
+        </article>
+
+        <article class="turismo-card" role="listitem" tabindex="0">
+          <div class="card-image-wrap">
+            <img src="img/turismo_2_desfile.jpg" alt="Desfile de comparsas con carrozas coloridas" class="card-image">
+          </div>
+          <h3 class="card-title">Desfiles y Cabalgatas</h3>
+          <p class="card-text">
+            Los desfiles se toman las calles de distintos barrios del Huila. Carrozas imponentes, coloridas y diseñadas por artesanos locales llenan de vida las festividades.
+          </p>
+        </article>
+
+        <article class="turismo-card" role="listitem" tabindex="0">
+          <div class="card-image-wrap">
+            <img src="img/turismo_3_reinado.jpg" alt="Reina del festival con vestido típico" class="card-image">
+          </div>
+          <h3 class="card-title">Reinado Popular</h3>
+          <p class="card-text">
+            Durante los días del Festival se realizan varios reinados. El Reinado Popular del Sanjuanero y el Departamental del Bambuco son algunos de los eventos más esperados.
+          </p>
+        </article>
+
+      </div>
+    </section>
+<!-- Galería de Fotos -->
+    <section id="galeria" class="content-section">
+  <h2>Galería de Fotos</h2>
+  <p>Disfruta una selección de imágenes representativas de la fiesta.</p>
+
+  <div class="galeria-fotos">
+    <figure>
+      <img src="img/imggaleria1.jpg" alt="Desfile colorido del San Pedro">
+    </figure>
+    <figure>
+      <img src="img/imggaleria2.jpg" alt="Comparsas y carrozas tradicionales">
+    </figure>
+    <figure>
+      <img src="img/imggaleria3.jpg" alt="Pareja bailando Sanjuanero Huilense">
+    </figure>
+  </div>
+</section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>&copy; <span id="year"></span> Fiestas del San Pedro — Neiva. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
